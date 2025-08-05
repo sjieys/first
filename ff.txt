@@ -4,4 +4,28 @@
 2. render에서 add new -> web service 만들기
 3. 아까 만든 repository 선택하기
 4. language: Node, Build command: npm install, start command: node server.js 로 설정
-5. vs code에서 
+5. vs code에서 폴더 만들고, server.js 파일 만들기
+6. 채팅에 보낸 코드 복붙+저장 후에, 터미널에 node .\server.js (엔터)
+
+HERE
+git init
+git remote add origin https://github.com/yourusername/your-repo.git <--!본인 저장소 링크
+git add .
+git commit -m "init"
+git push -u origin master  # 또는 main
+
+HERE: 로컬 브랜치를 main브랜치로 바꾸기
+git branch -m master main 
+git push -u origin main  
+
+
+
+
+
+
+1. 채팅에 보낸 코드로 server.js코드 바꾸고
+2. 사진으로 보낸 폴더구조 처럼 public, js폴더 만들고, test.js 만들고, test.html 만들기
+3. add + push하기
+    git add .
+    git commit -m "폴더 구조 바꿈"
+    git push origin main
