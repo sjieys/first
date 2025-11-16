@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1045175521913",
+    "project_id": "test-2f1e0",
+    "storage_bucket": "test-2f1e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045175521913:android:4be61c0edbef1d64f27aa8",
+        "android_client_info": {
+          "package_name": "com.example.mypots"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQN9xu8vGBwMuXJxtNBLcwpZBglBLk7Bk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

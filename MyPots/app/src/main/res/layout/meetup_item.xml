@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginTop="10dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- 왼쪽 썸네일 -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/pot_image"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/test_image"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Small"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <!-- 제목 -->
+        <TextView
+            android:id="@+id/pot_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="샘플 제목"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:layout_marginStart="12dp"
+            app:layout_constraintStart_toEndOf="@id/pot_image"
+            app:layout_constraintEnd_toStartOf="@id/pot_people_group"
+            app:layout_constraintTop_toTopOf="@id/pot_image"/>
+
+        <!-- 설명(한 줄) -->
+        <TextView
+            android:id="@+id/pot_description"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/test_description"
+            android:textSize="14sp"
+            android:textColor="#8A8A8A"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:layout_marginTop="6dp"
+            android:layout_marginStart="12dp"
+            app:layout_constraintStart_toEndOf="@id/pot_image"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/pot_title"/>
+
+        <!-- 시간(시계 아이콘 + 남은시간) 묶음 -->
+        <LinearLayout
+            android:id="@+id/timeGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="8dp"
+            app:layout_constraintStart_toEndOf="@id/pot_image"
+            app:layout_constraintTop_toBottomOf="@id/pot_description">
+
+            <ImageView
+                android:id="@+id/ivClock"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_clock_24"
+                app:tint="@color/safe_green" />
+
+            <TextView
+                android:id="@+id/tvRemain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/consume_time"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#22BF58"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+
+        <!-- 오른쪽 인원(사람 아이콘 + 숫자) -->
+        <LinearLayout
+            android:id="@+id/pot_people_group"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            app:layout_constraintTop_toTopOf="@id/pot_title"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:id="@+id/ivPerson"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@drawable/ic_person_outline_24"
+                app:tint="@color/black"/>
+
+            <TextView
+                android:id="@+id/tvCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2"
+                android:textSize="18sp"
+                android:textColor="#222222"
+                android:layout_marginStart="6dp"/>
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>
